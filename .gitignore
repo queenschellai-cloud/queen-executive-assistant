@@ -12,3 +12,6 @@ desktop.ini
 .env
 *.key
 secrets/
+
+# Claude Code local overrides (personal, not shared)
+.claude/settings.local.json

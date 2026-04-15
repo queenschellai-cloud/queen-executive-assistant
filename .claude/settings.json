@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"c:/Users/loris/Downloads/Queen Executive assistant\" && printf \"\\n- %s: Session ended. Last commit: %s\" \"$(date '+%Y-%m-%d %H:%M')\" \"$(git log --oneline -1 2>/dev/null || echo 'no commits yet')\" >> tasks/README.md 2>/dev/null || true",
+            "statusMessage": "Logging session to task list..."
+          }
+        ]
+      }
+    ]
+  }
+}
